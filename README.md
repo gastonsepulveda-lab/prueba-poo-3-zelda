@@ -1,2 +1,2 @@
-# prueba-poo-3-zelda
-evaluación asignada en programación orientada a objetos
+Utilizamos IA para que nos definiera el uso de @property, ya que desconocíamos su uso y de esta manera hicimos que funcionara el sistema de medallones para A Link to The Past.
+También la utilizamos como apoyo para el menú interactivo, de esta manera pudimos separar en un menú aparte los juegos ya registrados, ya que inicialmente todo estaba en un mismo menú, lo que lo volvía más engorroso y poco intuitivo.
