@@ -20,6 +20,10 @@ class Videojuegos_Zelda(ABC):
     def linea_temporal(self):
         return self.__linea_temporal
 
+    @abstractmethod
+    def obtener_espada_maestra(self):
+        pass
+
 # -- Todo lo que se relaciona con el juego "Zelda: Majora's Mask" -- #
 class Zelda_Majoras_Mask(Videojuegos_Zelda):
     def __init__(self, nombre, plataforma, año_lanzamiento, linea_temporal, mascaras):
